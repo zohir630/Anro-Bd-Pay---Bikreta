@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anro BD Pay – অ্যাপ ডাউনলোড</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600&family=Tiro+Bangla&display=swap">
+<style>
+:root{--bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--text:#1f1b16;--text2:#5e554a;--muted:#7b7266;--rule:rgba(31,27,22,.14);--hair:rgba(31,27,22,.08);--ac:#2E7D32;--acink:#1B5E20;--onac:#fff;--pos:#16803c;--neg:#b3402f;--ease:cubic-bezier(.22,1,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161513;--card:#1c1a18;--raised:#262421;--text:#efe9de;--text2:#aaa398;--muted:#8a847a;--rule:rgba(239,233,222,.16);--hair:rgba(239,233,222,.08);--ac:#5fae64;--acink:#7cc481;--onac:#10200f;--pos:#5fae64;--neg:#e0705f}}
+:root[data-theme="dark"]{--bg:#161513;--card:#1c1a18;--raised:#262421;--text:#efe9de;--text2:#aaa398;--muted:#8a847a;--rule:rgba(239,233,222,.16);--hair:rgba(239,233,222,.08);--ac:#5fae64;--acink:#7cc481;--onac:#10200f;--pos:#5fae64;--neg:#e0705f}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.75 "Anek Bangla","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--hair)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:60px}
+.lg{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;line-height:1}
+.lg img{width:28px;height:28px;border-radius:8px}
+.nl{display:flex;align-items:center;gap:24px}
+.nl a{color:var(--text2);text-decoration:none;font-size:15px;transition:color .15s var(--ease)}
+.nl a:hover{color:var(--text)}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;border:1px solid transparent;font:500 16px/1 "Anek Bangla",inherit;cursor:pointer;text-decoration:none;transition:background-color .15s var(--ease),transform .15s var(--ease)}
+.b:active{transform:scale(.98)}
+.bp{background:var(--ac);color:var(--onac)}.bp:hover{background:var(--acink)}
+.bs{background:var(--card);color:var(--text);border-color:var(--rule)}.bs:hover{background:var(--raised)}
+.sm{min-height:36px;padding:0 16px;font-size:15px}
+.hero{overflow:hidden}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:80px 24px 0}
+.hx{padding-bottom:80px}
+h1{font:400 clamp(36px,5.4vw,60px)/1.28 "Tiro Bangla","Anek Bangla",serif;margin:0 0 20px;letter-spacing:-.01em}
+.lead{color:var(--text2);font-size:18px;line-height:1.8;margin:0 0 32px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.dm{min-height:28px;margin:12px 0 0;font-size:14px;color:var(--acink)}
+.fact{margin:8px 0 0;color:var(--muted);font-size:14px}
+.vis{align-self:end;height:560px;overflow:hidden;display:flex;justify-content:center}
+.ph{width:300px;height:620px;flex:none;border-radius:40px;background:#1a1816;padding:10px;box-shadow:0 12px 32px rgba(0,0,0,.14);border:1px solid var(--rule)}
+.sc{height:100%;border-radius:30px;background:#f7f4ee;overflow:hidden;color:#1f1b16;padding-top:36px}
+.wc{margin:0 12px;border-radius:16px;background:#1B5E20;color:#fff;padding:16px}
+.wc small{display:block;font-size:12px;line-height:16px;opacity:.8}
+.wc strong{display:block;font:500 28px/1.3 "Anek Bangla",sans-serif;margin:4px 0 16px;font-variant-numeric:tabular-nums}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tl i,.tl2 i{font-style:normal;background:rgba(255,255,255,.14);border-radius:8px;text-align:center;font-size:11px;line-height:16px;padding:8px 2px;min-height:48px;display:flex;align-items:center;justify-content:center}
+.tl2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.tl2 i{min-height:36px}
+.sg{display:flex;margin:16px 12px 8px;background:#e8e1d5;border-radius:10px;padding:4px;font-size:11px;line-height:16px;text-align:center}
+.sg span{flex:1;padding:6px 0;border-radius:6px;color:#5e554a}.sg .on{background:#fdfbf7;color:#1f1b16;font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tx{display:flex;align-items:center;gap:12px;background:#fdfbf7;border:1px solid rgba(31,27,22,.08);border-radius:12px;margin:8px 12px 0;padding:12px}
+.tx u{width:32px;height:32px;border-radius:50%;background:#e8e1d5;color:#5e554a;display:flex;align-items:center;justify-content:center;font-size:12px;text-decoration:none;flex:none}
+.tx div{flex:1;font-size:11px;line-height:16px;color:#5e554a}
+.tx b{display:block;font-size:14px;line-height:20px;font-weight:500;font-variant-numeric:tabular-nums}
+.tx .p{color:#16803c}.tx .n{color:#1f1b16}
+.tx s{text-decoration:none;font-size:11px;color:#7b7266}
+section{padding:80px 0 0;content-visibility:auto;contain-intrinsic-size:auto 640px}
+.hd{margin:0 0 32px;max-width:560px}
+.hd small{display:block;color:var(--acink);font-size:14px;margin-bottom:8px}
+h2{font:400 clamp(28px,3.6vw,38px)/1.35 "Tiro Bangla","Anek Bangla",serif;margin:0}
+.lr{list-style:none;margin:0;padding:0;border-top:1px dotted var(--rule)}
+.lr li{display:grid;grid-template-columns:56px 1fr 1.5fr;gap:16px;align-items:baseline;padding:20px 12px;border-bottom:1px dotted var(--rule);transition:background-color .15s var(--ease)}
+.lr li:hover{background:var(--card)}
+.lr .no{color:var(--muted);font:400 18px/1 "Tiro Bangla",serif}
+.lr h3{margin:0;font-size:18px;font-weight:500;line-height:1.5}
+.lr p{margin:0;color:var(--text2);font-size:15px;line-height:1.75}
+.sp{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.sp p{color:var(--text2);margin:0 0 20px}
+.rw{list-style:none;margin:0;padding:0;border-top:1px dotted var(--rule)}
+.rw li{padding:12px 0;border-bottom:1px dotted var(--rule);color:var(--text2);font-size:15px}
+.qc{width:240px;margin:0 auto;background:#fff;border-radius:16px;padding:20px;border:1px solid var(--rule);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.qc svg{display:block;width:100%;height:auto;shape-rendering:crispEdges}
+.qc span{display:block;text-align:center;color:#5e554a;font-size:12px;line-height:16px;margin-top:12px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.st .no{font:400 40px/1 "Tiro Bangla",serif;color:var(--ac);display:block;margin-bottom:12px}
+.st b{display:block;font-weight:500;font-size:18px;line-height:1.5;margin-bottom:4px}
+.st span{color:var(--text2);font-size:15px}
+.pm{display:grid;grid-template-columns:160px 1fr;border-top:1px dotted var(--rule)}
+.pm dt,.pm dd{margin:0;padding:16px 0;border-bottom:1px dotted var(--rule)}
+.pm dt{color:var(--muted);font-size:14px}.pm dd{font-size:18px;font-weight:500}
+.fq{max-width:760px}
+details{border-bottom:1px dotted var(--rule);padding:16px 0}
+details:first-child{border-top:1px dotted var(--rule)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--muted);font-size:20px;line-height:1.4}
+details[open] summary:after{content:"–"}
+details p{margin:8px 0 0;color:var(--text2);font-size:15px}
+.fin{margin:80px 0 0;background:#1B5E20;color:#f4efe4;border-radius:20px;padding:48px 32px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.fin h2{color:#f4efe4;margin:0 0 8px}.fin p{margin:0;opacity:.85;max-width:420px}
+.fin .b{background:#f4efe4;color:#1B5E20}.fin .b:hover{background:#fff}
+.fin .dm{color:#d6ead7}
+footer{color:var(--muted);font-size:14px;padding:48px 24px}
+.js .rv{opacity:0;transform:translateY(12px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .45s var(--ease),transform .45s var(--ease);transition-delay:var(--d,0ms)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hx>*{animation:up .5s var(--ease) both}.hx>*:nth-child(2){animation-delay:50ms}.hx>*:nth-child(3){animation-delay:100ms}.hx>*:nth-child(4){animation-delay:150ms}
+.vis .ph{animation:up .6s var(--ease) 120ms both}
+@media(max-width:860px){.hg{grid-template-columns:1fr;gap:32px;padding-top:48px}.hx{padding-bottom:0}.vis{height:440px}.nl a{display:none}.lr li{grid-template-columns:40px 1fr;row-gap:4px}.lr p{grid-column:2}.sp{grid-template-columns:1fr;gap:32px}.st{grid-template-columns:1fr;gap:24px}.pm{grid-template-columns:1fr}.pm dt{padding-bottom:0;border-bottom:0}section{padding-top:64px}.fin{padding:32px 24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hx>*,.vis .ph{animation:none}.js .rv{opacity:1;transform:none}.js .rv.in{transition:none}}
+</style></head><body>
+<nav><div class="w nv"><div class="lg"><img src="data:image/png;base64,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" alt="">Anro BD Pay</div>
+<div class="nl"><a href="#features">ফিচার</a><a href="#qr">QR পেমেন্ট</a><a href="#install">ইনস্টল</a><a href="#faq">প্রশ্ন</a><button class="b bp sm dl">ডাউনলোড</button></div></div></nav>
+
+<header class="hero"><div class="w hg">
+<div class="hx"><h1>টাকা, অর্ডার আর QR পেমেন্ট এক অ্যাপে</h1>
+<p class="lead">Anro BD Pay-তে ওয়ালেটে টাকা অ্যাড ও উইথড্র করা যায়, QR স্ক্যান করে অন্য ইউজারকে টাকা পাঠানো যায়, আর অর্ডারের অবস্থা অ্যাপেই দেখা যায়।</p>
+<div class="cta"><button class="b bp dl">অ্যাপ ডাউনলোড করুন</button><a class="b bs" href="#features">ফিচার দেখুন</a></div>
+<div class="dm" role="status"></div>
+<p class="fact">ভার্সন 1.0 · Android 5.0 বা তার উপরে</p></div>
+<div class="vis" aria-hidden="true"><div class="ph"><div class="sc">
+<div class="wc"><small>Wallet Balance</small><strong>৳ 2,450</strong>
+<div class="tl"><i>Add Money</i><i>Withdraw</i><i>Sales</i><i>History</i></div>
+<div class="tl2"><i>My QR</i><i>Scan &amp; Pay</i></div></div>
+<div class="sg"><span>Withdrawals</span><span>Deposits</span><span class="on">Transfers</span></div>
+<div class="tx"><u>R</u><div><b class="p">+ 500 Tk</b>Received from Rahim</div><s>Success</s></div>
+<div class="tx"><u>K</u><div><b class="n">- 200 Tk</b>Sent to Karim</div><s>Success</s></div>
+<div class="tx"><u>B</u><div><b class="p">+ 1,000 Tk</b>Deposit via bKash</div><s>Success</s></div>
+</div></div></div></div></header>
+
+<main class="w">
+<section id="features"><div class="hd rv"><small>ফিচার</small><h2>অ্যাপে যা যা আছে</h2></div>
+<ol class="lr" id="fl"></ol></section>
+
+<section id="qr"><div class="sp"><div class="rv"><div class="hd" style="margin-bottom:24px"><small>QR পেমেন্ট</small><h2>স্ক্যান করুন, পাঠিয়ে দিন</h2></div>
+<p>প্রত্যেক ইউজারের নিজস্ব QR কোড আছে। অন্য Anro BD Pay ইউজার সেটি স্ক্যান করলেই টাকা পাঠাতে পারবেন। এই কোড অন্য কোনো অ্যাপে কাজ করে না।</p>
+<ul class="rw"><li>My QR থেকে নিজের কোড দেখান</li><li>Scan &amp; Pay-তে ক্যামেরা দিয়ে কোড স্ক্যান করুন</li><li>প্রাপকের নাম দেখে পরিমাণ দিন ও Send চাপুন</li><li>দুই পক্ষই অ্যাপে নোটিফিকেশন ও হিস্টরি পাবেন</li></ul></div>
+<div class="rv"><div class="qc"><svg viewBox="-2 -2 25 25" role="img" aria-label="নমুনা QR কোড"><rect x="-2" y="-2" width="25" height="25" fill="#fff"/><path d="M0 0h7v1h-7zM12 0h1v1h-1zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h2v1h-2zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h2v1h-2zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h7v1h-7zM10 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM9 8h3v1h-3zM16 8h1v1h-1zM19 8h1v1h-1zM0 9h1v1h-1zM5 9h1v1h-1zM9 9h2v1h-2zM13 9h1v1h-1zM15 9h2v1h-2zM18 9h3v1h-3zM2 10h2v1h-2zM5 10h4v1h-4zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM19 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM9 11h1v1h-1zM15 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM6 12h2v1h-2zM9 12h1v1h-1zM12 12h6v1h-6zM20 12h1v1h-1zM8 13h1v1h-1zM10 13h2v1h-2zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM0 14h7v1h-7zM10 14h2v1h-2zM14 14h3v1h-3zM19 14h2v1h-2zM0 15h1v1h-1zM6 15h1v1h-1zM11 15h2v1h-2zM15 15h2v1h-2zM20 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM8 16h4v1h-4zM16 16h1v1h-1zM0 17h1v1h-1zM2 17h3v1h-3zM6 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM18 17h2v1h-2zM0 18h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM12 18h6v1h-6zM20 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM0 20h7v1h-7zM8 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM16 20h1v1h-1zM19 20h2v1h-2z" fill="#1f1b16"/></svg><span>নমুনা কোড</span></div></div></div></section>
+
+<section><div class="hd rv"><small>শুরু করা</small><h2>তিন ধাপে শুরু</h2></div>
+<div class="st"><div class="rv"><span class="no">১</span><b>অ্যাপ ইনস্টল করুন</b><span>APK ডাউনলোড করে ফোনে ইনস্টল করুন।</span></div><div class="rv" style="--d:50ms"><span class="no">২</span><b>Google দিয়ে লগইন</b><span>এক ট্যাপে লগইন, পরে সেভ করা অ্যাকাউন্টে আবার এক ট্যাপ।</span></div><div class="rv" style="--d:100ms"><span class="no">৩</span><b>লেনদেন শুরু করুন</b><span>টাকা অ্যাড করুন, অর্ডার দিন বা QR দিয়ে পাঠান।</span></div></div></section>
+
+<section><div class="hd rv"><small>পেমেন্ট মেথড</small><h2>টাকা অ্যাড করার উপায়</h2></div>
+<dl class="pm rv"><dt>লোকাল</dt><dd>bKash, Nagad</dd><dt>আন্তর্জাতিক</dt><dd>Visa, Binance, Bybit, USDT</dd></dl></section>
+
+<section id="install"><div class="hd rv"><small>ইনস্টল গাইড</small><h2>ইনস্টল করবেন যেভাবে</h2></div>
+<ol class="lr rv"><li><span class="no">১</span><h3>ডাউনলোড</h3><p>উপরের ডাউনলোড বাটনে চাপুন, APK ফাইল নামবে।</p></li>
+<li><span class="no">২</span><h3>অনুমতি দিন</h3><p>ফাইল খুললে "অজানা উৎস থেকে ইনস্টল"-এর অনুমতি চাইতে পারে, দিয়ে দিন।</p></li>
+<li><span class="no">৩</span><h3>ইনস্টল ও চালু</h3><p>Install চাপুন, তারপর অ্যাপ খুলে লগইন করুন।</p></li></ol></section>
+
+<section id="faq"><div class="hd rv"><small>সাধারণ প্রশ্ন</small><h2>প্রশ্ন ও উত্তর</h2></div><div class="fq rv">
+<details><summary>অ্যাপটি কি বিনামূল্যে?</summary><p>হ্যাঁ, ডাউনলোড ও ইনস্টল করতে কোনো টাকা লাগে না।</p></details>
+<details><summary>"Install blocked" দেখালে কী করব?</summary><p>ফোনের সেটিংসে গিয়ে ব্রাউজার বা ফাইল ম্যানেজারকে অজানা অ্যাপ ইনস্টলের অনুমতি দিন, তারপর আবার চেষ্টা করুন।</p></details>
+<details><summary>QR দিয়ে কার কাছে টাকা পাঠানো যায়?</summary><p>শুধু Anro BD Pay-এর অন্য ইউজারের কাছে। এই QR কোড অন্য কোনো অ্যাপে কাজ করে না।</p></details>
+<details><summary>নোটিফিকেশন কীভাবে আসে?</summary><p>অর্ডার, ডিপোজিট, উইথড্র বা টাকা পাওয়ার খবর অ্যাপের ভিতরে দেখানো হয়। অ্যাপে ঢুকলেই না দেখা নোটিফিকেশন একসাথে দেখতে পাবেন।</p></details>
+<details><summary>নতুন ভার্সন এলে কী করব?</summary><p>অ্যাপ নিজেই জানাবে এবং অ্যাপের ভিতর থেকেই আপডেট ডাউনলোড করে ইনস্টল করা যাবে।</p></details>
+<details><summary>iPhone-এ চলবে?</summary><p>না, এটি শুধু Android ফোনের জন্য।</p></details>
+</div></section>
+
+<div class="fin rv"><div><h2>Anro BD Pay ডাউনলোড করুন</h2><p>ওয়ালেট, অর্ডার আর QR পেমেন্ট এক জায়গায়।</p></div><div><button class="b dl">অ্যাপ ডাউনলোড করুন</button><div class="dm" role="status"></div></div></div>
+</main>
+<footer class="w">Anro BD Pay · com.anro.ztbd</footer>
+
+<script>
+document.documentElement.className="js";
+// Put the APK link here (for example a GitHub release link). Until then the buttons show a notice.
+var DOWNLOAD_URL="Anro BD Pay.apk";
+var F=[["ওয়ালেট","bKash, Nagad সহ একাধিক মেথডে টাকা অ্যাড করুন, উইথড্র রিকোয়েস্ট দিন ও ব্যালেন্স এক জায়গায় দেখুন।"],
+["QR পেমেন্ট","নিজের QR কোড দেখান বা স্ক্যান করে অন্য ইউজারকে সরাসরি টাকা পাঠান।"],
+["সহজ অর্ডার","সাইজ ও পিস বেছে, ডেলিভারির তথ্য দিয়ে ধাপে ধাপে অর্ডার সম্পন্ন করুন।"],
+["অর্ডার ট্র্যাকিং","কনফার্ম, শিপড, ডেলিভারড – প্রতিটি ধাপের অবস্থা হিস্টরিতে দেখুন।"],
+["ইন-অ্যাপ নোটিফিকেশন","অর্ডার, ডিপোজিট, উইথড্র ও টাকা পাওয়ার খবর অ্যাপে ঢুকলেই পাবেন।"],
+["সার্চ, সর্ট ও ফিল্টার","হোম স্ক্রিনে পণ্য খুঁজুন, সাজান ও ক্যাটাগরি ধরে ফিল্টার করুন।"],
+["ফেভারিট ও কার্ট","পছন্দের পণ্য সেভ করুন এবং কার্টে জমিয়ে একসাথে অর্ডার করুন।"],
+["সেলস ড্যাশবোর্ড","বিক্রেতারা আয়, লাভ ও অর্ডারের সারসংক্ষেপ এক নজরে দেখতে পারেন।"],
+["সেভ করা অ্যাকাউন্ট","Google লগইন, আর ফোনে সেভ থাকা অ্যাকাউন্টে এক ট্যাপে ফিরে আসা।"],
+["অ্যাপের ভিতরেই আপডেট","নতুন ভার্সন এলে অ্যাপ থেকেই ডাউনলোড ও ইনস্টল করুন।"],
+["নোটিশ","গুরুত্বপূর্ণ ঘোষণা অ্যাপে একবার দেখানো হয়।"],
+["সাপোর্ট","সমস্যা হলে অ্যাপ থেকেই সাপোর্টের সাথে যোগাযোগ করা যায়।"]];
+var D="+8801856591506";
+function bn(n){return String(n).split("").map(function(c){return D[+c]}).join("")}
+document.getElementById("fl").innerHTML=F.map(function(f,i){return '<li class="rv"><span class="no">'+bn(i+1<10?"0"+(i+1):i+1)+'</span><h3>'+f[0]+'</h3><p>'+f[1]+'</p></li>'}).join("");
+Array.prototype.forEach.call(document.querySelectorAll(".dl"),function(b){b.addEventListener("click",function(){
+ var m=(b.parentNode.querySelector(".dm")||b.parentNode.parentNode.querySelector(".dm")||document.querySelector(".dm"));
+ if(DOWNLOAD_URL){window.location.href=DOWNLOAD_URL;m.textContent="ডাউনলোড শুরু হচ্ছে";}
+ else{m.textContent="ডাউনলোড লিংক খুব শীঘ্রই যোগ করা হবে";m.scrollIntoView({block:"center"})}
+})});
+// scroll reveal: opacity and transform only, one observer, each item shown once
+var els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.05});
+ Array.prototype.forEach.call(els,function(el,i){
+  var p=el.parentNode,k=0,s=el;while((s=s.previousElementSibling)){if(s.classList.contains("rv"))k++}
+  if(!el.style.getPropertyValue("--d")&&el.tagName==="LI")el.style.setProperty("--d",Math.min(k,5)*40+"ms");
+  io.observe(el)});
+}else{Array.prototype.forEach.call(els,function(el){el.classList.add("in")})}
+</script></body></html>
